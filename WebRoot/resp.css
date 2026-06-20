@@ -1,0 +1,101 @@
+/* 响应式样式 */
+
+/* 添加 viewport meta 标签到所有页面 */
+/* <meta name="viewport" content="width=device-width, initial-scale=1.0" /> */
+
+/* 平板设备 */
+@media screen and (max-width: 768px) {
+    #panelwrap {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .center_content {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    #right_wrap {
+        width: 100%;
+        float: none;
+    }
+
+    .sidebar {
+        width: 100%;
+        float: none;
+        margin-top: 10px;
+    }
+
+    .header_right {
+        font-size: 12px;
+    }
+
+    .submenu ul {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0;
+        margin: 0;
+    }
+
+    .submenu ul li {
+        display: inline-block;
+        margin: 2px;
+    }
+
+    table#rounded-corner {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    table#rounded-corner th,
+    table#rounded-corner td {
+        padding: 6px 4px;
+        word-break: break-all;
+    }
+
+    .form_row label {
+        width: 100%;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .form_input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form_submit {
+        width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* 手机设备 */
+@media screen and (max-width: 480px) {
+    .header .title {
+        font-size: 16px;
+    }
+
+    .submenu ul li a {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+
+    table#rounded-corner {
+        font-size: 11px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .form_row {
+        margin-bottom: 8px;
+    }
+}

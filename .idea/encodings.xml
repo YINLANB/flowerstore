@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/src/com/flower/bean/Dingdan.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/bean/Fenlei.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/bean/Gonggao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/bean/Gouwuche.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/bean/Product.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/bean/User.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/dao/DingdanDao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/dao/FenleiDao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/dao/GonggaoDao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/dao/GouwucheDao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/dao/ProductDao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/dao/UserDao.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/servlet/IndexServlet.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/servlet/ManageServlet.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/servlet/ShouyeServlet.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/util/Arith.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/util/DBConn.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/util/Fenye.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/util/Pager.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/com/flower/util/Util.java" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>
